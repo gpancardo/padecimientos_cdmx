@@ -1,0 +1,701 @@
+delegacion,ano,detecciones,fecha
+     Aguascalientes,2002,,2002-01-01
+     Baja California,2002,,2002-01-01
+     Baja California Sur,2002,425,2002-01-01
+     Campeche,2002,12244,2002-01-01
+     Coahuila ,2002,,2002-01-01
+     Colima,2002,98,2002-01-01
+     Chiapas,2002,1918,2002-01-01
+     Chihuahua,2002,4,2002-01-01
+     D.F. Norte,2002,3,2002-01-01
+     D.F. Sur,2002,2,2002-01-01
+     Durango,2002,342,2002-01-01
+     Guanajuato,2002,,2002-01-01
+     Guerrero,2002,3724,2002-01-01
+     Hidalgo,2002,,2002-01-01
+     Jalisco,2002,118,2002-01-01
+     México Oriente,2002,,2002-01-01
+     México Poniente,2002,,2002-01-01
+     Michoacán,2002,1431,2002-01-01
+     Morelos,2002,13,2002-01-01
+     Nayarit,2002,2506,2002-01-01
+     Nuevo León,2002,,2002-01-01
+     Oaxaca,2002,7393,2002-01-01
+     Puebla,2002,209,2002-01-01
+     Querétaro,2002,,2002-01-01
+     Quintana Roo,2002,4307,2002-01-01
+     San Luis Potosí,2002,795,2002-01-01
+     Sinaloa,2002,115,2002-01-01
+     Sonora,2002,4105,2002-01-01
+     Tabasco,2002,11201,2002-01-01
+     Tamaulipas,2002,597,2002-01-01
+     Tlaxcala,2002,,2002-01-01
+     Veracruz Norte,2002,1654,2002-01-01
+     Veracruz Sur,2002,13202,2002-01-01
+     Yucatán,2002,108,2002-01-01
+     Zacatecas,2002,,2002-01-01
+     Aguascalientes,2003,15,2003-01-01
+     Baja California,2003,439,2003-01-01
+     Baja California Sur,2003,50,2003-01-01
+     Campeche,2003,6499,2003-01-01
+     Coahuila ,2003,330,2003-01-01
+     Colima,2003,55,2003-01-01
+     Chiapas,2003,5127,2003-01-01
+     Chihuahua,2003,4444,2003-01-01
+     D.F. Norte,2003,23,2003-01-01
+     D.F. Sur,2003,46,2003-01-01
+     Durango,2003,1261,2003-01-01
+     Guanajuato,2003,156,2003-01-01
+     Guerrero,2003,1212,2003-01-01
+     Hidalgo,2003,16,2003-01-01
+     Jalisco,2003,405,2003-01-01
+     México Oriente,2003,76,2003-01-01
+     México Poniente,2003,14,2003-01-01
+     Michoacán,2003,1248,2003-01-01
+     Morelos,2003,13,2003-01-01
+     Nayarit,2003,414,2003-01-01
+     Nuevo León,2003,,2003-01-01
+     Oaxaca,2003,2368,2003-01-01
+     Puebla,2003,70,2003-01-01
+     Querétaro,2003,3,2003-01-01
+     Quintana Roo,2003,3999,2003-01-01
+     San Luis Potosí,2003,109,2003-01-01
+     Sinaloa,2003,83,2003-01-01
+     Sonora,2003,86,2003-01-01
+     Tabasco,2003,5902,2003-01-01
+     Tamaulipas,2003,493,2003-01-01
+     Tlaxcala,2003,18,2003-01-01
+     Veracruz Norte,2003,152,2003-01-01
+     Veracruz Sur,2003,4178,2003-01-01
+     Yucatán,2003,19,2003-01-01
+     Zacatecas,2003,,2003-01-01
+     Aguascalientes,2005,20,2005-01-01
+     Baja California,2005,240,2005-01-01
+     Baja California Sur,2005,63,2005-01-01
+     Campeche,2005,1512,2005-01-01
+     Coahuila ,2005,90,2005-01-01
+     Colima,2005,45,2005-01-01
+     Chiapas,2005,279,2005-01-01
+     Chihuahua,2005,60,2005-01-01
+     D.F. Norte,2005,160,2005-01-01
+     D.F. Sur,2005,110,2005-01-01
+     Durango,2005,9,2005-01-01
+     Guanajuato,2005,140,2005-01-01
+     Guerrero,2005,2034,2005-01-01
+     Hidalgo,2005,110,2005-01-01
+     Jalisco,2005,290,2005-01-01
+     México Oriente,2005,290,2005-01-01
+     México Poniente,2005,36,2005-01-01
+     Michoacán,2005,1440,2005-01-01
+     Morelos,2005,410,2005-01-01
+     Nayarit,2005,243,2005-01-01
+     Nuevo León,2005,120,2005-01-01
+     Oaxaca,2005,2709,2005-01-01
+     Puebla,2005,45,2005-01-01
+     Querétaro,2005,70,2005-01-01
+     Quintana Roo,2005,5823,2005-01-01
+     San Luis Potosí,2005,8940,2005-01-01
+     Sinaloa,2005,100,2005-01-01
+     Sonora,2005,40,2005-01-01
+     Tabasco,2005,14544,2005-01-01
+     Tamaulipas,2005,730,2005-01-01
+     Tlaxcala,2005,9,2005-01-01
+     Veracruz Norte,2005,120,2005-01-01
+     Veracruz Sur,2005,26811,2005-01-01
+     Yucatán,2005,18,2005-01-01
+     Zacatecas,2005,9,2005-01-01
+     Aguascalientes,2006,68,2006-01-01
+     Baja California,2006,291,2006-01-01
+     Baja California Sur,2006,59,2006-01-01
+     Campeche,2006,433,2006-01-01
+     Coahuila ,2006,345,2006-01-01
+     Colima,2006,45,2006-01-01
+     Chiapas,2006,279,2006-01-01
+     Chihuahua,2006,214,2006-01-01
+     D.F. Norte,2006,254,2006-01-01
+     D.F. Sur,2006,446,2006-01-01
+     Durango,2006,137,2006-01-01
+     Guanajuato,2006,379,2006-01-01
+     Guerrero,2006,169,2006-01-01
+     Hidalgo,2006,136,2006-01-01
+     Jalisco,2006,514,2006-01-01
+     México Oriente,2006,354,2006-01-01
+     México Poniente,2006,223,2006-01-01
+     Michoacán,2006,223,2006-01-01
+     Morelos,2006,165,2006-01-01
+     Nayarit,2006,110,2006-01-01
+     Nuevo León,2006,144,2006-01-01
+     Oaxaca,2006,518,2006-01-01
+     Puebla,2006,159,2006-01-01
+     Querétaro,2006,45,2006-01-01
+     Quintana Roo,2006,1386,2006-01-01
+     San Luis Potosí,2006,4007,2006-01-01
+     Sinaloa,2006,154,2006-01-01
+     Sonora,2006,135,2006-01-01
+     Tabasco,2006,1822,2006-01-01
+     Tamaulipas,2006,316,2006-01-01
+     Tlaxcala,2006,33,2006-01-01
+     Veracruz Norte,2006,341,2006-01-01
+     Veracruz Sur,2006,782,2006-01-01
+     Yucatán,2006,325,2006-01-01
+     Zacatecas,2006,41,2006-01-01
+     Aguascalientes,2008,1,2008-01-01
+     Baja California,2008,33,2008-01-01
+     Baja California Sur,2008,2,2008-01-01
+     Campeche,2008,89,2008-01-01
+     Coahuila ,2008,22,2008-01-01
+     Colima,2008,9,2008-01-01
+     Chiapas,2008,106,2008-01-01
+     Chihuahua,2008,20,2008-01-01
+     D.F. Norte,2008,15,2008-01-01
+     D.F. Sur,2008,7,2008-01-01
+     Durango,2008,13,2008-01-01
+     Guanajuato,2008,17,2008-01-01
+     Guerrero,2008,1,2008-01-01
+     Hidalgo,2008,16,2008-01-01
+     Jalisco,2008,52,2008-01-01
+     México Oriente,2008,42,2008-01-01
+     México Poniente,2008,73,2008-01-01
+     Michoacán,2008,56,2008-01-01
+     Morelos,2008,7,2008-01-01
+     Nayarit,2008,3,2008-01-01
+     Nuevo León,2008,23,2008-01-01
+     Oaxaca,2008,87,2008-01-01
+     Puebla,2008,12,2008-01-01
+     Querétaro,2008,28,2008-01-01
+     Quintana Roo,2008,580,2008-01-01
+     San Luis Potosí,2008,3136,2008-01-01
+     Sinaloa,2008,12,2008-01-01
+     Sonora,2008,14,2008-01-01
+     Tabasco,2008,567,2008-01-01
+     Tamaulipas,2008,8,2008-01-01
+     Tlaxcala,2008,1,2008-01-01
+     Veracruz Norte,2008,157,2008-01-01
+     Veracruz Sur,2008,240,2008-01-01
+     Yucatán,2008,7,2008-01-01
+     Zacatecas,2008,6,2008-01-01
+     Aguascalientes,2009,2,2009-01-01
+     Baja California,2009,266,2009-01-01
+     Baja California Sur,2009,13,2009-01-01
+     Campeche,2009,140,2009-01-01
+     Coahuila ,2009,22,2009-01-01
+     Colima,2009,12,2009-01-01
+     Chiapas,2009,55,2009-01-01
+     Chihuahua,2009,41,2009-01-01
+     D.F. Norte,2009,28,2009-01-01
+     D.F. Sur,2009,18,2009-01-01
+     Durango,2009,4,2009-01-01
+     Guanajuato,2009,37,2009-01-01
+     Guerrero,2009,10,2009-01-01
+     Hidalgo,2009,25,2009-01-01
+     Jalisco,2009,70,2009-01-01
+     México Oriente,2009,57,2009-01-01
+     México Poniente,2009,115,2009-01-01
+     Michoacán,2009,22,2009-01-01
+     Morelos,2009,8,2009-01-01
+     Nayarit,2009,8,2009-01-01
+     Nuevo León,2009,33,2009-01-01
+     Oaxaca,2009,109,2009-01-01
+     Puebla,2009,17,2009-01-01
+     Querétaro,2009,92,2009-01-01
+     Quintana Roo,2009,567,2009-01-01
+     San Luis Potosí,2009,3680,2009-01-01
+     Sinaloa,2009,40,2009-01-01
+     Sonora,2009,15,2009-01-01
+     Tabasco,2009,195,2009-01-01
+     Tamaulipas,2009,21,2009-01-01
+     Tlaxcala,2009,,2009-01-01
+     Veracruz Norte,2009,35,2009-01-01
+     Veracruz Sur,2009,192,2009-01-01
+     Yucatán,2009,4,2009-01-01
+     Zacatecas,2009,5,2009-01-01
+     Aguascalientes,2010,2,2010-01-01
+     Baja California,2010,39,2010-01-01
+     Baja California Sur,2010,29,2010-01-01
+     Campeche,2010,51,2010-01-01
+     Coahuila ,2010,40,2010-01-01
+     Colima,2010,10,2010-01-01
+     Chiapas,2010,44,2010-01-01
+     Chihuahua,2010,22,2010-01-01
+     D.F. Norte,2010,15,2010-01-01
+     D.F. Sur,2010,15,2010-01-01
+     Durango,2010,9,2010-01-01
+     Guanajuato,2010,74,2010-01-01
+     Guerrero,2010,8,2010-01-01
+     Hidalgo,2010,7,2010-01-01
+     Jalisco,2010,62,2010-01-01
+     México Oriente,2010,62,2010-01-01
+     México Poniente,2010,38,2010-01-01
+     Michoacán,2010,29,2010-01-01
+     Morelos,2010,27,2010-01-01
+     Nayarit,2010,7,2010-01-01
+     Nuevo León,2010,154,2010-01-01
+     Oaxaca,2010,26,2010-01-01
+     Puebla,2010,30,2010-01-01
+     Querétaro,2010,33,2010-01-01
+     Quintana Roo,2010,1241,2010-01-01
+     San Luis Potosí,2010,925,2010-01-01
+     Sinaloa,2010,56,2010-01-01
+     Sonora,2010,13,2010-01-01
+     Tabasco,2010,62,2010-01-01
+     Tamaulipas,2010,128,2010-01-01
+     Tlaxcala,2010,7,2010-01-01
+     Veracruz Norte,2010,70,2010-01-01
+     Veracruz Sur,2010,108,2010-01-01
+     Yucatán,2010,4,2010-01-01
+     Zacatecas,2010,56,2010-01-01
+     Aguascalientes,2011,2,2011-01-01
+     Baja California,2011,39,2011-01-01
+     Baja California Sur,2011,29,2011-01-01
+     Campeche,2011,51,2011-01-01
+     Coahuila ,2011,40,2011-01-01
+     Colima,2011,10,2011-01-01
+     Chiapas,2011,44,2011-01-01
+     Chihuahua,2011,22,2011-01-01
+     D.F. Norte,2011,15,2011-01-01
+     D.F. Sur,2011,15,2011-01-01
+     Durango,2011,9,2011-01-01
+     Guanajuato,2011,74,2011-01-01
+     Guerrero,2011,8,2011-01-01
+     Hidalgo,2011,7,2011-01-01
+     Jalisco,2011,62,2011-01-01
+     México Oriente,2011,62,2011-01-01
+     México Poniente,2011,38,2011-01-01
+     Michoacán,2011,29,2011-01-01
+     Morelos,2011,27,2011-01-01
+     Nayarit,2011,7,2011-01-01
+     Nuevo León,2011,154,2011-01-01
+     Oaxaca,2011,26,2011-01-01
+     Puebla,2011,30,2011-01-01
+     Querétaro,2011,33,2011-01-01
+     Quintana Roo,2011,1241,2011-01-01
+     San Luis Potosí,2011,925,2011-01-01
+     Sinaloa,2011,56,2011-01-01
+     Sonora,2011,13,2011-01-01
+     Tabasco,2011,62,2011-01-01
+     Tamaulipas,2011,128,2011-01-01
+     Tlaxcala,2011,7,2011-01-01
+     Veracruz Norte,2011,70,2011-01-01
+     Veracruz Sur,2011,108,2011-01-01
+     Yucatán,2011,4,2011-01-01
+     Zacatecas,2011,56,2011-01-01
+     Aguascalientes,2012,2,2012-01-01
+     Baja California,2012,22,2012-01-01
+     Baja California Sur,2012,2,2012-01-01
+     Campeche,2012,14,2012-01-01
+     Coahuila ,2012,48,2012-01-01
+     Colima,2012,2,2012-01-01
+     Chiapas,2012,35,2012-01-01
+     Chihuahua,2012,16,2012-01-01
+     D.F. Norte,2012,23,2012-01-01
+     D.F. Sur,2012,33,2012-01-01
+     Durango,2012,11,2012-01-01
+     Guanajuato,2012,69,2012-01-01
+     Guerrero,2012,5,2012-01-01
+     Hidalgo,2012,7,2012-01-01
+     Jalisco,2012,59,2012-01-01
+     México Oriente,2012,36,2012-01-01
+     México Poniente,2012,13,2012-01-01
+     Michoacán,2012,51,2012-01-01
+     Morelos,2012,23,2012-01-01
+     Nayarit,2012,8,2012-01-01
+     Nuevo León,2012,64,2012-01-01
+     Oaxaca,2012,12,2012-01-01
+     Puebla,2012,9,2012-01-01
+     Querétaro,2012,62,2012-01-01
+     Quintana Roo,2012,571,2012-01-01
+     San Luis Potosí,2012,5,2012-01-01
+     Sinaloa,2012,79,2012-01-01
+     Sonora,2012,10,2012-01-01
+     Tabasco,2012,61,2012-01-01
+     Tamaulipas,2012,63,2012-01-01
+     Tlaxcala,2012,5,2012-01-01
+     Veracruz Norte,2012,99,2012-01-01
+     Veracruz Sur,2012,107,2012-01-01
+     Yucatán,2012,8,2012-01-01
+     Zacatecas,2012,2,2012-01-01
+     Aguascalientes,2013,2,2013-01-01
+     Baja California,2013,14,2013-01-01
+     Baja California Sur,2013,3,2013-01-01
+     Campeche,2013,2,2013-01-01
+     Coahuila ,2013,32,2013-01-01
+     Colima,2013,5,2013-01-01
+     Chiapas,2013,19,2013-01-01
+     Chihuahua,2013,7,2013-01-01
+     D.F. Norte,2013,8,2013-01-01
+     D.F. Sur,2013,31,2013-01-01
+     Durango,2013,5,2013-01-01
+     Guanajuato,2013,75,2013-01-01
+     Guerrero,2013,2,2013-01-01
+     Hidalgo,2013,14,2013-01-01
+     Jalisco,2013,50,2013-01-01
+     México Oriente,2013,43,2013-01-01
+     México Poniente,2013,6,2013-01-01
+     Michoacán,2013,12,2013-01-01
+     Morelos,2013,38,2013-01-01
+     Nayarit,2013,11,2013-01-01
+     Nuevo León,2013,66,2013-01-01
+     Oaxaca,2013,10,2013-01-01
+     Puebla,2013,7,2013-01-01
+     Querétaro,2013,65,2013-01-01
+     Quintana Roo,2013,491,2013-01-01
+     San Luis Potosí,2013,2,2013-01-01
+     Sinaloa,2013,43,2013-01-01
+     Sonora,2013,7,2013-01-01
+     Tabasco,2013,12,2013-01-01
+     Tamaulipas,2013,43,2013-01-01
+     Tlaxcala,2013,5,2013-01-01
+     Veracruz Norte,2013,69,2013-01-01
+     Veracruz Sur,2013,39,2013-01-01
+     Yucatán,2013,7,2013-01-01
+     Zacatecas,2013,2,2013-01-01
+     Aguascalientes,2014,1,2014-01-01
+     Baja California,2014,15,2014-01-01
+     Baja California Sur,2014,2,2014-01-01
+     Campeche,2014,5,2014-01-01
+     Coahuila ,2014,48,2014-01-01
+     Colima,2014,22,2014-01-01
+     Chiapas,2014,12,2014-01-01
+     Chihuahua,2014,10,2014-01-01
+     D.F. Norte,2014,11,2014-01-01
+     D.F. Sur,2014,114,2014-01-01
+     Durango,2014,12,2014-01-01
+     Guanajuato,2014,17,2014-01-01
+     Guerrero,2014,23,2014-01-01
+     Hidalgo,2014,45,2014-01-01
+     Jalisco,2014,10,2014-01-01
+     México Oriente,2014,14,2014-01-01
+     México Poniente,2014,15,2014-01-01
+     Michoacán,2014,11,2014-01-01
+     Morelos,2014,72,2014-01-01
+     Nayarit,2014,16,2014-01-01
+     Nuevo León,2014,8,2014-01-01
+     Oaxaca,2014,31,2014-01-01
+     Puebla,2014,249,2014-01-01
+     Querétaro,2014,6,2014-01-01
+     Quintana Roo,2014,35,2014-01-01
+     San Luis Potosí,2014,6,2014-01-01
+     Sinaloa,2014,7,2014-01-01
+     Sonora,2014,31,2014-01-01
+     Tabasco,2014,3,2014-01-01
+     Tamaulipas,2014,69,2014-01-01
+     Tlaxcala,2014,43,2014-01-01
+     Veracruz Norte,2014,13,2014-01-01
+     Veracruz Sur,2014,5,2014-01-01
+     Yucatán,2014,7,2014-01-01
+     Zacatecas,2014,21,2014-01-01
+     Aguascalientes,2015,9,2015-01-01
+     Baja California,2015,25,2015-01-01
+     Baja California Sur,2015,15,2015-01-01
+     Campeche,2015,1,2015-01-01
+     Coahuila ,2015,29,2015-01-01
+     Colima,2015,7,2015-01-01
+     Chiapas,2015,2,2015-01-01
+     Chihuahua,2015,17,2015-01-01
+     D.F. Norte,2015,6,2015-01-01
+     D.F. Sur,2015,28,2015-01-01
+     Durango,2015,18,2015-01-01
+     Guanajuato,2015,105,2015-01-01
+     Guerrero,2015,13,2015-01-01
+     Hidalgo,2015,9,2015-01-01
+     Jalisco,2015,26,2015-01-01
+     México Oriente,2015,24,2015-01-01
+     México Poniente,2015,11,2015-01-01
+     Michoacán,2015,21,2015-01-01
+     Morelos,2015,25,2015-01-01
+     Nayarit,2015,263,2015-01-01
+     Nuevo León,2015,25,2015-01-01
+     Oaxaca,2015,10,2015-01-01
+     Puebla,2015,9,2015-01-01
+     Querétaro,2015,29,2015-01-01
+     Quintana Roo,2015,485,2015-01-01
+     San Luis Potosí,2015,3,2015-01-01
+     Sinaloa,2015,41,2015-01-01
+     Sonora,2015,3,2015-01-01
+     Tabasco,2015,6,2015-01-01
+     Tamaulipas,2015,23,2015-01-01
+     Tlaxcala,2015,2,2015-01-01
+     Veracruz Norte,2015,58,2015-01-01
+     Veracruz Sur,2015,158,2015-01-01
+     Yucatán,2015,13,2015-01-01
+     Zacatecas,2015,2,2015-01-01
+     Aguascalientes,2016,2,2016-01-01
+     Baja California,2016,14,2016-01-01
+     Baja California Sur,2016,27,2016-01-01
+     Campeche,2016,1,2016-01-01
+     Coahuila ,2016,31,2016-01-01
+     Colima,2016,6,2016-01-01
+     Chiapas,2016,7,2016-01-01
+     Chihuahua,2016,13,2016-01-01
+     D.F. Norte,2016,16,2016-01-01
+     D.F. Sur,2016,30,2016-01-01
+     Durango,2016,27,2016-01-01
+     Guanajuato,2016,81,2016-01-01
+     Guerrero,2016,10,2016-01-01
+     Hidalgo,2016,7,2016-01-01
+     Jalisco,2016,59,2016-01-01
+     México Oriente,2016,31,2016-01-01
+     México Poniente,2016,11,2016-01-01
+     Michoacán,2016,11,2016-01-01
+     Morelos,2016,16,2016-01-01
+     Nayarit,2016,5,2016-01-01
+     Nuevo León,2016,42,2016-01-01
+     Oaxaca,2016,9,2016-01-01
+     Puebla,2016,8,2016-01-01
+     Querétaro,2016,32,2016-01-01
+     Quintana Roo,2016,287,2016-01-01
+     San Luis Potosí,2016,4,2016-01-01
+     Sinaloa,2016,38,2016-01-01
+     Sonora,2016,10,2016-01-01
+     Tabasco,2016,7,2016-01-01
+     Tamaulipas,2016,29,2016-01-01
+     Tlaxcala,2016,1,2016-01-01
+     Veracruz Norte,2016,114,2016-01-01
+     Veracruz Sur,2016,109,2016-01-01
+     Yucatán,2016,14,2016-01-01
+     Zacatecas,2016,1,2016-01-01
+     Aguascalientes,2017,5,2017-01-01
+     Baja California,2017,30,2017-01-01
+     Baja California Sur,2017,11,2017-01-01
+     Campeche,2017,5,2017-01-01
+     Coahuila ,2017,16,2017-01-01
+     Colima,2017,4,2017-01-01
+     Chiapas,2017,17,2017-01-01
+     Chihuahua,2017,22,2017-01-01
+     D.F. Norte,2017,6,2017-01-01
+     D.F. Sur,2017,30,2017-01-01
+     Durango,2017,11,2017-01-01
+     Guanajuato,2017,75,2017-01-01
+     Guerrero,2017,28,2017-01-01
+     Hidalgo,2017,9,2017-01-01
+     Jalisco,2017,72,2017-01-01
+     México Oriente,2017,44,2017-01-01
+     México Poniente,2017,10,2017-01-01
+     Michoacán,2017,21,2017-01-01
+     Morelos,2017,12,2017-01-01
+     Nayarit,2017,12,2017-01-01
+     Nuevo León,2017,53,2017-01-01
+     Oaxaca,2017,20,2017-01-01
+     Puebla,2017,100,2017-01-01
+     Querétaro,2017,43,2017-01-01
+     Quintana Roo,2017,144,2017-01-01
+     San Luis Potosí,2017,1,2017-01-01
+     Sinaloa,2017,55,2017-01-01
+     Sonora,2017,12,2017-01-01
+     Tabasco,2017,10,2017-01-01
+     Tamaulipas,2017,28,2017-01-01
+     Tlaxcala,2017,1,2017-01-01
+     Veracruz Norte,2017,84,2017-01-01
+     Veracruz Sur,2017,34,2017-01-01
+     Yucatán,2017,11,2017-01-01
+     Zacatecas,2017,2,2017-01-01
+     Aguascalientes,2018,7,2018-01-01
+     Baja California,2018,17,2018-01-01
+     Baja California Sur,2018,4,2018-01-01
+     Campeche,2018,13,2018-01-01
+     Coahuila ,2018,27,2018-01-01
+     Colima,2018,2,2018-01-01
+     Chiapas,2018,23,2018-01-01
+     Chihuahua,2018,18,2018-01-01
+     D.F. Norte,2018,14,2018-01-01
+     D.F. Sur,2018,21,2018-01-01
+     Durango,2018,1,2018-01-01
+     Guanajuato,2018,69,2018-01-01
+     Guerrero,2018,31,2018-01-01
+     Hidalgo,2018,12,2018-01-01
+     Jalisco,2018,40,2018-01-01
+     México Oriente,2018,39,2018-01-01
+     México Poniente,2018,9,2018-01-01
+     Michoacán,2018,25,2018-01-01
+     Morelos,2018,12,2018-01-01
+     Nayarit,2018,13,2018-01-01
+     Nuevo León,2018,69,2018-01-01
+     Oaxaca,2018,42,2018-01-01
+     Puebla,2018,16,2018-01-01
+     Querétaro,2018,31,2018-01-01
+     Quintana Roo,2018,53,2018-01-01
+     San Luis Potosí,2018,13,2018-01-01
+     Sinaloa,2018,59,2018-01-01
+     Sonora,2018,14,2018-01-01
+     Tabasco,2018,5,2018-01-01
+     Tamaulipas,2018,28,2018-01-01
+     Tlaxcala,2018,0,2018-01-01
+     Veracruz Norte,2018,56,2018-01-01
+     Veracruz Sur,2018,28,2018-01-01
+     Yucatán,2018,10,2018-01-01
+     Zacatecas,2018,6,2018-01-01
+     Aguascalientes,2019,5,2019-01-01
+     Baja California,2019,37,2019-01-01
+     Baja California Sur,2019,3,2019-01-01
+     Campeche,2019,14,2019-01-01
+     Coahuila ,2019,26,2019-01-01
+     Colima,2019,3,2019-01-01
+     Chiapas,2019,30,2019-01-01
+     Chihuahua,2019,32,2019-01-01
+     D.F. Norte,2019,13,2019-01-01
+     D.F. Sur,2019,31,2019-01-01
+     Durango,2019,13,2019-01-01
+     Guanajuato,2019,67,2019-01-01
+     Guerrero,2019,12,2019-01-01
+     Hidalgo,2019,14,2019-01-01
+     Jalisco,2019,40,2019-01-01
+     México Oriente,2019,50,2019-01-01
+     México Poniente,2019,7,2019-01-01
+     Michoacán,2019,24,2019-01-01
+     Morelos,2019,13,2019-01-01
+     Nayarit,2019,9,2019-01-01
+     Nuevo León,2019,60,2019-01-01
+     Oaxaca,2019,21,2019-01-01
+     Puebla,2019,12,2019-01-01
+     Querétaro,2019,11,2019-01-01
+     Quintana Roo,2019,92,2019-01-01
+     San Luis Potosí,2019,10,2019-01-01
+     Sinaloa,2019,88,2019-01-01
+     Sonora,2019,24,2019-01-01
+     Tabasco,2019,16,2019-01-01
+     Tamaulipas,2019,32,2019-01-01
+     Tlaxcala,2019,3,2019-01-01
+     Veracruz Norte,2019,42,2019-01-01
+     Veracruz Sur,2019,129,2019-01-01
+     Yucatán,2019,23,2019-01-01
+     Zacatecas,2019,8,2019-01-01
+     Aguascalientes,2020,1,2020-01-01
+     Baja California,2020,7,2020-01-01
+     Baja California Sur,2020,3,2020-01-01
+     Campeche,2020,0,2020-01-01
+     Coahuila ,2020,13,2020-01-01
+     Colima,2020,1,2020-01-01
+     Chiapas,2020,16,2020-01-01
+     Chihuahua,2020,10,2020-01-01
+     D.F. Norte,2020,7,2020-01-01
+     D.F. Sur,2020,17,2020-01-01
+     Durango,2020,4,2020-01-01
+     Guanajuato,2020,77,2020-01-01
+     Guerrero,2020,5,2020-01-01
+     Hidalgo,2020,5,2020-01-01
+     Jalisco,2020,22,2020-01-01
+     México Oriente,2020,22,2020-01-01
+     México Poniente,2020,3,2020-01-01
+     Michoacán,2020,17,2020-01-01
+     Morelos,2020,4,2020-01-01
+     Nayarit,2020,5,2020-01-01
+     Nuevo León,2020,44,2020-01-01
+     Oaxaca,2020,2,2020-01-01
+     Puebla,2020,6,2020-01-01
+     Querétaro,2020,17,2020-01-01
+     Quintana Roo,2020,8,2020-01-01
+     San Luis Potosí,2020,1,2020-01-01
+     Sinaloa,2020,18,2020-01-01
+     Sonora,2020,26,2020-01-01
+     Tabasco,2020,9,2020-01-01
+     Tamaulipas,2020,16,2020-01-01
+     Tlaxcala,2020,9,2020-01-01
+     Veracruz Norte,2020,22,2020-01-01
+     Veracruz Sur,2020,15,2020-01-01
+     Yucatán,2020,6,2020-01-01
+     Zacatecas,2020,4,2020-01-01
+     Aguascalientes,2021,53,2021-01-01
+     Baja California,2021,10,2021-01-01
+     Baja California Sur,2021,6,2021-01-01
+     Campeche,2021,5,2021-01-01
+     Coahuila ,2021,27,2021-01-01
+     Colima,2021,4,2021-01-01
+     Chiapas,2021,34,2021-01-01
+     Chihuahua,2021,93,2021-01-01
+     D.F. Norte,2021,10,2021-01-01
+     D.F. Sur,2021,53,2021-01-01
+     Durango,2021,10,2021-01-01
+     Guanajuato,2021,63,2021-01-01
+     Guerrero,2021,8,2021-01-01
+     Hidalgo,2021,13,2021-01-01
+     Jalisco,2021,80,2021-01-01
+     México Oriente,2021,47,2021-01-01
+     México Poniente,2021,55,2021-01-01
+     Michoacán,2021,20,2021-01-01
+     Morelos,2021,11,2021-01-01
+     Nayarit,2021,4,2021-01-01
+     Nuevo León,2021,43,2021-01-01
+     Oaxaca,2021,9,2021-01-01
+     Puebla,2021,15,2021-01-01
+     Querétaro,2021,23,2021-01-01
+     Quintana Roo,2021,24,2021-01-01
+     San Luis Potosí,2021,34,2021-01-01
+     Sinaloa,2021,15,2021-01-01
+     Sonora,2021,20,2021-01-01
+     Tabasco,2021,6,2021-01-01
+     Tamaulipas,2021,596,2021-01-01
+     Tlaxcala,2021,13,2021-01-01
+     Veracruz Norte,2021,30,2021-01-01
+     Veracruz Sur,2021,15,2021-01-01
+     Yucatán,2021,3,2021-01-01
+     Zacatecas,2021,4,2021-01-01
+     Aguascalientes,2022,42,2022-01-01
+     Baja California,2022,83,2022-01-01
+     Baja California Sur,2022,4,2022-01-01
+     Campeche,2022,3,2022-01-01
+     Coahuila ,2022,23,2022-01-01
+     Colima,2022,2,2022-01-01
+     Chiapas,2022,75,2022-01-01
+     Chihuahua,2022,95,2022-01-01
+     D.F. Norte,2022,51,2022-01-01
+     D.F. Sur,2022,46,2022-01-01
+     Durango,2022,5,2022-01-01
+     Guanajuato,2022,14,2022-01-01
+     Guerrero,2022,56,2022-01-01
+     Hidalgo,2022,55,2022-01-01
+     Jalisco,2022,69,2022-01-01
+     México Oriente,2022,197,2022-01-01
+     México Poniente,2022,4,2022-01-01
+     Michoacán,2022,4,2022-01-01
+     Morelos,2022,64,2022-01-01
+     Nayarit,2022,9,2022-01-01
+     Nuevo León,2022,7,2022-01-01
+     Oaxaca,2022,10,2022-01-01
+     Puebla,2022,31,2022-01-01
+     Querétaro,2022,23,2022-01-01
+     Quintana Roo,2022,15,2022-01-01
+     San Luis Potosí,2022,47,2022-01-01
+     Sinaloa,2022,11,2022-01-01
+     Sonora,2022,13,2022-01-01
+     Tabasco,2022,8,2022-01-01
+     Tamaulipas,2022,29,2022-01-01
+     Tlaxcala,2022,28,2022-01-01
+     Veracruz Norte,2022,15,2022-01-01
+     Veracruz Sur,2022,6,2022-01-01
+     Yucatán,2022,31,2022-01-01
+     Zacatecas,2022,66,2022-01-01
+     Aguascalientes,2023,25,2023-01-01
+     Baja California,2023,26,2023-01-01
+     Baja California Sur,2023,5,2023-01-01
+     Campeche,2023,6,2023-01-01
+     Coahuila ,2023,26,2023-01-01
+     Colima,2023,9,2023-01-01
+     Chiapas,2023,10,2023-01-01
+     Chihuahua,2023,17,2023-01-01
+     D.F. Norte,2023,18,2023-01-01
+     D.F. Sur,2023,52,2023-01-01
+     Durango,2023,11,2023-01-01
+     Guanajuato,2023,38,2023-01-01
+     Guerrero,2023,9,2023-01-01
+     Hidalgo,2023,10,2023-01-01
+     Jalisco,2023,35,2023-01-01
+     México Oriente,2023,81,2023-01-01
+     México Poniente,2023,11,2023-01-01
+     Michoacán,2023,43,2023-01-01
+     Morelos,2023,9,2023-01-01
+     Nayarit,2023,7,2023-01-01
+     Nuevo León,2023,49,2023-01-01
+     Oaxaca,2023,9,2023-01-01
+     Puebla,2023,3,2023-01-01
+     Querétaro,2023,11,2023-01-01
+     Quintana Roo,2023,36,2023-01-01
+     San Luis Potosí,2023,11,2023-01-01
+     Sinaloa,2023,24,2023-01-01
+     Sonora,2023,29,2023-01-01
+     Tabasco,2023,7,2023-01-01
+     Tamaulipas,2023,15,2023-01-01
+     Tlaxcala,2023,12,2023-01-01
+     Veracruz Norte,2023,14,2023-01-01
+     Veracruz Sur,2023,22,2023-01-01
+     Yucatán,2023,15,2023-01-01
+     Zacatecas,2023,7,2023-01-01
